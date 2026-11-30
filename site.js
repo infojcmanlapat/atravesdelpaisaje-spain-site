@@ -1,9 +1,7 @@
 (function(){
-  /* Drop an approved Spain track in assets/audio/ and set AUDIO_SRC
-     to its relative path, e.g. 'assets/audio/mi-tema.mp3'. Until then,
-     pressing play shows a gentle "Próximamente" state.
-     Do not reuse the Brasil track. */
-  var AUDIO_SRC = '';
+  /* Approved Spain track. To change it, drop a new file in
+     assets/audio/ and update AUDIO_SRC. */
+  var AUDIO_SRC = 'assets/audio/sin-corriente.mp3';
 
   var d=document;
   var toggle=d.querySelector('.nav-toggle');
@@ -27,12 +25,19 @@
   if(pill && audio){
     if(AUDIO_SRC){
       audio.src=AUDIO_SRC;
-      var playingLabel='Pausar la música del viaje';
-      var pausedLabel='Reproducir la música del viaje';
+      var playingLabel='Pausar Sin Corriente, de JCM Music';
+      var pausedLabel='Reproducir Sin Corriente, de JCM Music';
+      if(soon){
+        soon.textContent='Sin Corriente — JCM Music';
+      }
       function setState(on){
+        pill.classList.toggle('is-playing', on);
         pill.setAttribute('aria-pressed', on ? 'true' : 'false');
         pill.setAttribute('aria-label', on ? playingLabel : pausedLabel);
-        if(soon){ soon.hidden=true; soon.classList.remove('show'); }
+        if(soon){
+          soon.hidden=!on;
+          soon.classList.toggle('show', on);
+        }
       }
       pill.addEventListener('click', function(){
         if(audio.paused){
