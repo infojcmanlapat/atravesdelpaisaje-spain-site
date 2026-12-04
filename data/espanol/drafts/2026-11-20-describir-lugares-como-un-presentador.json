@@ -5,8 +5,29 @@
   "title": "Describir lugares como un presentador",
   "category": "Estudio",
   "unit": "Semana 03 · Día 5",
-  "intro": "",
-  "expressions": [],
+  "intro": "Cómo presentar un sitio en vídeo: dónde está, cómo es, por qué es famoso y qué hay.",
+  "expressions": [
+    {
+      "es": "está en",
+      "gloss": "Dice dónde está un sitio."
+    },
+    {
+      "es": "es famoso por",
+      "gloss": "Explica por qué destaca."
+    },
+    {
+      "es": "hay",
+      "gloss": "Dice lo que hay allí."
+    },
+    {
+      "es": "está lleno de",
+      "gloss": "Hay mucho de algo."
+    },
+    {
+      "es": "hace calor",
+      "gloss": "Habla del tiempo."
+    }
+  ],
   "notes": null,
   "photo": null,
   "photo_alt": "",

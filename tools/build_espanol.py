@@ -235,16 +235,21 @@ def cards_guides(guides):
 def cards_ebooks(ebooks):
     s = ''
     for b in ebooks:
-        free = b['kind'] == 'free'
+        kind = b.get('kind', 'paid')
         link = b.get('link', '#')
         soon = link in ('#', '')
         cover = ('<img src="%s" alt="Portada de %s" loading="lazy">' % (E(b['cover']), E(b['title']))) if b.get('cover') else 'Portada<br>próximamente'
-        price = 'Gratis' if free else ('%s €' % b['price'] if b.get('price') else 'Precio por definir')
-        act = '<span class="soon-tag">Próximamente</span>' if soon else '<span class="soon-tag" style="border-style:solid">%s</span>' % ('Descargar gratis' if free else 'Comprar')
+        if kind == 'free':
+            label, price, kcls, buy = 'Gratis', 'Gratis', ' free', 'Descargar gratis'
+        elif kind in ('either', 'free-or-paid'):
+            label, price, kcls, buy = 'Gratis o de pago', 'Gratis o de pago', '', 'Ver opciones'
+        else:
+            label, price, kcls, buy = 'De pago', ('%s €' % b['price'] if b.get('price') else 'Precio por definir'), '', 'Comprar'
+        act = '<span class="soon-tag">Próximamente</span>' if soon else '<span class="soon-tag" style="border-style:solid">%s</span>' % buy
         tagw = 'div' if soon else 'a'
         attrs = '' if soon else (' href="%s" target="_blank" rel="noopener"' % E(link))
         s += '''<%s class="c"%s><div class="cover">%s</div><span class="k%s">%s</span><h3>%s</h3><p>%s</p><span class="price">%s</span>%s</%s>
-''' % (tagw, attrs, cover, ' free' if free else '', 'Gratis' if free else 'De pago', E(b['title']), E(b['description']), price, act, tagw)
+''' % (tagw, attrs, cover, kcls, label, E(b['title']), E(b['description']), price, act, tagw)
     return s
 
 def roadmap(r):

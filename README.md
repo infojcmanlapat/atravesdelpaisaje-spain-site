@@ -39,7 +39,7 @@ espanol/img/                                notebook art + real photos
 
 **Add or publish a study guide.** Edit `study_guides.json` (the first 4 by `order` appear in the sidebar). Every `link` is `"#"` (shows "Descarga próximamente") until a **public** PDF URL exists. The source PDFs live in JC's private Drive and must not be linked as they are.
 
-**Add an ebook.** Edit `ebooks.json`: `kind` `free` or `paid`, `price` (`null` = "Precio por definir"; otherwise a string like `"9,90"`, shown in €), `cover` (image path or `null`), `link` (`"#"` = "Próximamente"). The current five are ideas only; no price has been set.
+**Add an ebook.** Edit `ebooks.json`: `kind` `free` (Gratis), `paid` (De pago) or `either` (Gratis o de pago); `price` (`null` = "Precio por definir" on paid titles; otherwise a string like `"9,90"`, shown in €), `cover` (image path or `null`), `link` (`"#"` = "Próximamente"). The current five are ideas only; no price has been set.
 
 **Roadmap.** `roadmap.json` lists Fase 1 (Unidad 1–11), the learning goals (`goals`) and the later phases. Unit state is `past`, `current` or `next`.
 

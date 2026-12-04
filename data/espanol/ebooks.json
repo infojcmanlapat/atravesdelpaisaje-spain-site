@@ -1,50 +1,50 @@
 {
   "ebooks": [
     {
-      "id": "errores-tipicos",
-      "title": "Errores típicos al hablar español",
+      "id": "50-expresiones-de-espana",
+      "title": "50 expresiones de España para hablar con naturalidad",
       "kind": "free",
-      "description": "Hoja de consulta con los fallos más comunes, como la concordancia de «emocionado/a».",
+      "description": "Muletillas, conectores y frases para opinar, tomadas de la Unidad 1, para hablar con más naturalidad.",
       "price": null,
       "cover": null,
       "link": "#",
       "status": "soon"
     },
     {
-      "id": "pasados-en-una-pagina",
-      "title": "Los pasados en una página",
-      "kind": "free",
-      "description": "Indefinido, imperfecto y perfecto explicados en una sola página.",
-      "price": null,
-      "cover": null,
-      "link": "#",
-      "status": "soon"
-    },
-    {
-      "id": "cuaderno-contar-historias",
-      "title": "Cuaderno de ejercicios: contar historias",
+      "id": "presentacion-de-3-minutos",
+      "title": "Tu presentación de 3 minutos en español",
       "kind": "paid",
-      "description": "Las guías de estudio y las lecciones de la Unidad 2 reunidas en un cuaderno, con ejercicios y soluciones.",
+      "description": "Un plan de cuatro semanas de la Unidad 1, con un texto modelo, ejercicios y una lista de autoevaluación.",
       "price": null,
       "cover": null,
       "link": "#",
       "status": "soon"
     },
     {
-      "id": "palabra-del-dia-viajar",
-      "title": "Palabra del Día: vocabulario para viajar por España",
+      "id": "contar-historias-tres-pasados",
+      "title": "Contar historias: los tres pasados en España",
       "kind": "paid",
-      "description": "Las Palabras del Día de Instagram con frases de ejemplo para viajar por España.",
+      "description": "El pretérito perfecto, el indefinido y el imperfecto de la Unidad 2, con práctica para contar un viaje.",
       "price": null,
       "cover": null,
       "link": "#",
       "status": "soon"
     },
     {
-      "id": "mi-primer-ano",
-      "title": "Aprender español de adulto: mi primer año",
+      "id": "palabra-del-dia-paisajes",
+      "title": "Palabra del día: paisajes de España",
+      "kind": "either",
+      "description": "Un vocabulario de paisajes de España, elaborado a partir de las Palabras del Día publicadas en Instagram.",
+      "price": null,
+      "cover": null,
+      "link": "#",
+      "status": "soon"
+    },
+    {
+      "id": "ccse-paso-a-paso",
+      "title": "CCSE paso a paso",
       "kind": "paid",
-      "description": "Este diario de estudio en formato libro: el primer año aprendiendo español de España.",
+      "description": "Práctica de civismo en español sencillo, con cuestionarios, para prepararte el CCSE.",
       "price": null,
       "cover": null,
       "link": "#",
