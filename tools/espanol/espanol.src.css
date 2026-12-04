@@ -175,7 +175,7 @@ a.c:hover{background:rgba(255,255,255,.1)}
   .nav-toggle svg{width:28u;height:21u}
   .m-hero{display:none}
   .stage{height:1154u;padding:0;background:url(img/bg-d.jpg) center top/1536u 1154u no-repeat}
-  .subline{position:absolute;z-index:6;left:1084u;top:187u;width:auto;padding:2.5u 10u;margin:0;border-radius:11u;background:rgba(24,18,26,.52);font:600 12.4u/20u var(--sans);letter-spacing:.1em;text-shadow:0 1px 3px rgba(0,0,0,.6);text-align:left;white-space:nowrap}
+  .subline{position:absolute;z-index:6;left:1090u;top:188u;width:auto;padding:0;margin:0;background:none;font:600 12.4u/20u var(--sans);letter-spacing:.1em;text-shadow:0 1px 4px rgba(0,0,0,.7);text-align:left;white-space:nowrap}
   .nb{position:absolute;left:0;top:0;width:1536u;height:1024u;margin:0;padding:0;border:0;border-radius:0;box-shadow:none;background:none;overflow:visible;pointer-events:none}
   .nb>*,.nb .exp-list a{pointer-events:auto}
   .art{display:none}
@@ -195,7 +195,7 @@ a.c:hover{background:rgba(255,255,255,.1)}
   .note-text{position:absolute;left:182u;top:861u;width:470u;margin:0;padding:0;font:500 28.5u/34u var(--hand);color:#2b2118;transform:rotate(-1.2deg);transform-origin:0 0}
   .polaroid{position:absolute;left:700u;top:698u;width:240u;height:268u;margin:0;transform-origin:0 0;transform:matrix(1,.126,-.2052,1,0,0);z-index:3}
   .pol{width:240u;height:268u;padding:10u 14u 30u 9u;box-shadow:0 3u 9u rgba(40,20,8,.32)}
-  .pol img{width:100%;height:100%;aspect-ratio:auto}
+  .pol img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover}
   .pol::after{left:80u;top:-6u;width:83u;height:32u;transform:rotate(-3deg);background:rgba(226,190,120,.8)}
   .side{display:block;position:absolute;left:0;top:0;width:0;height:0}
   .vid{position:absolute;left:0;top:0;width:0;height:0;border:0;padding:0;background:none;box-shadow:none;border-radius:0}

@@ -143,8 +143,9 @@ def stage(e, entries, guides, site, base, rel, is_index):
     # rel = path from this page to /espanol/ ('' for index, '../' for entry pages)
     recent = entries[:3]
     rec = ''
-    for x in recent:
-        thumb = x.get('thumb') or 'img/thumb-1.jpg'
+    thumbs = ['img/thumb-1.jpg', 'img/thumb-2.jpg', 'img/thumb-3.jpg']
+    for i, x in enumerate(recent):
+        thumb = x.get('thumb') or thumbs[i % 3]
         rec += '''<li><a href="%s%s/"><img src="%s" alt="" loading="lazy" width="252" height="132"><span class="rt"><h3>%s</h3><time datetime="%s">%s</time></span></a></li>
 ''' % (rel, x['slug'], base_img(thumb, rel), E(x['title']), x['date'], date_short(x['date']))
     if len(recent) < 3:

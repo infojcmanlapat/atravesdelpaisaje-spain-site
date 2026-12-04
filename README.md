@@ -45,13 +45,4 @@ espanol/img/                                notebook art + real photos
 
 `/espanol/` is `noindex,nofollow` and is not in `sitemap.xml` while the content is under review. To open it up, remove the robots meta line in `head()` of `build_espanol.py` and add the URL to the sitemap.
 
-**Art and photo sources.** The notebook, ribbon, tags, sketch and the header composition (JC, logo, title, brush strokes, tile pillar, olive branch) come from the approved mockup. The header backdrop and the three live photos are real photos from Pexels (Pexels License: free to use, no attribution required); the generated scenery that was in the mockup was removed from the page background:
-
-| Use | Pexels photo | Notes |
-| --- | --- | --- |
-| Header backdrop (Alhambra, Granada) | https://www.pexels.com/photo/37386806/ | graded and recomposed behind the mockup foreground |
-| Polaroid default photo (Seville street, La Giralda) | https://www.pexels.com/photo/historic-street-view-of-seville-with-la-giralda-34627615/ | cropped |
-| "Vídeo en breve" poster (Plaza de España, Seville) | https://www.pexels.com/photo/5470586/ | cropped |
-| Entry thumbnail (Alhambra) | https://www.pexels.com/photo/37386806/ | cropped |
-
-The home page art (`img/hero*`, tiles, footer, etc.) was not changed here and may contain AI-generated scenery; replace it with real licensed photos if that matters.
+**Art and photo sources.** The notebook, ribbon, tags, Sagrada Familia sketch and the header composition (JC, logo, title, brush strokes, tile pillar, olive branch) come from the approved mockup. The header backdrop (Alhambra, mountains and sunset sky), the default polaroid (Seville street with the Giralda), the "Vídeo en breve" poster (Plaza de España) and the entry thumbnails are cropped from that same mockup, including its generated scenery, as on the home page.
