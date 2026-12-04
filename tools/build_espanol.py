@@ -15,7 +15,7 @@ DATA = os.environ.get('ESPANOL_DATA') or os.path.join(ROOT, 'data', 'espanol')
 OUT = os.environ.get('ESPANOL_OUT') or os.path.join(ROOT, 'espanol')
 
 MONTHS = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre']
-MABBR = ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic']
+MABBR = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic']
 MAX_EXPR, MAX_INTRO, MAX_NOTE, MAX_GLOSS, MAX_TERM = 5, 190, 120, 32, 22
 warnings = []
 
@@ -155,7 +155,7 @@ def stage(e, entries, guides, site, base, rel, is_index):
         if g.get('link', '#') not in ('#', ''):
             gl += '<li><a href="%s" target="_blank" rel="noopener"><span class="gt">%s</span><svg class="ga" width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>\n' % (E(g['link']), E(g['short']))
         else:
-            gl += '<li><span class="g"><span class="gt">%s</span><span class="soon">Descarga próximamente</span><svg class="ga" width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg></span></li>\n' % E(g['short'])
+            gl += '<li><span class="g"><span class="gt">%s</span><span class="soon">Disponible próximamente</span><svg class="ga" width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg></span></li>\n' % E(g['short'])
     ex = ''
     for x in e['expressions']:
         ex += '<li>%s<b>%s</b><span>%s</span></li>\n' % (ico('ck'), E(x['es']), E(x['gloss']))
@@ -181,13 +181,13 @@ def stage(e, entries, guides, site, base, rel, is_index):
     <p class="intro">%s</p>
     <div class="cardwrap"><span class="art art-tag-exp" aria-hidden="true"></span>
     <section class="card card-exp" aria-labelledby="h-exp">
-      <h3 class="sr" id="h-exp">Expresiones Clave</h3>
+      <h3 class="sr" id="h-exp">Expresiones clave</h3>
       <ul class="exp-list">
 %s      </ul>
     </section></div>
     <div class="cardwrap"><span class="art art-tag-notes" aria-hidden="true"></span>
     <section class="card card-notes" aria-labelledby="h-notes">
-      <h3 class="sr" id="h-notes">Mis Notas</h3>
+      <h3 class="sr" id="h-notes">Mis notas</h3>
       %s
     </section></div>
     <figure class="polaroid"><div class="pol"><img src="%s" alt="%s" width="640" height="750"></div></figure>
@@ -199,13 +199,13 @@ def stage(e, entries, guides, site, base, rel, is_index):
     </div>
     <section class="panel guides" aria-labelledby="h-guias">
       <span class="art art-head-guias" aria-hidden="true"></span>
-      <h2 class="sr" id="h-guias">Guías de Estudio</h2>
+      <h2 class="sr" id="h-guias">Guías de estudio</h2>
       <ul class="guide-list">
 %s      </ul>
     </section>
     <section class="panel panel-recent" aria-labelledby="h-rec">
       <span class="art art-head-rec" aria-hidden="true"></span>
-      <h2 class="sr" id="h-rec">Entradas Recientes</h2>
+      <h2 class="sr" id="h-rec">Entradas recientes</h2>
       <ul class="recent-list">
 %s      </ul>
     </section>
@@ -226,7 +226,7 @@ def cards_guides(guides):
     for g in guides:
         link = g.get('link', '#')
         soon = link in ('#', '')
-        tag = '<span class="soon-tag">Descarga próximamente</span>' if soon else '<span class="soon-tag" style="border-style:solid">Descargar PDF</span>'
+        tag = '<span class="soon-tag">Disponible próximamente</span>' if soon else '<span class="soon-tag" style="border-style:solid">Descargar PDF</span>'
         tagw = 'div' if soon else 'a'
         attrs = '' if soon else (' href="%s" target="_blank" rel="noopener"' % E(link))
         s += '<%s class="c"%s><span class="k">%s</span><span class="when">%s</span><h3>%s</h3><p>%s</p>%s</%s>\n' % (
@@ -271,17 +271,18 @@ def page_index(entries, guides_data, ebooks, road, site):
     guides = guides_data['guides']
     rs, goals, later = roadmap(road)
     secs = guides_data['sections']
-    secs_txt = ', '.join(secs[:-1]) + ' y ' + secs[-1][0].lower() + secs[-1][1:]
+    lc = [secs[0]] + [s[0].lower() + s[1:] for s in secs[1:]]
+    secs_txt = ', '.join(lc[:-1]) + ' y ' + lc[-1]
     more = '''<div class="more">
-<section class="sec" id="entradas" aria-labelledby="s-ent"><h2 id="s-ent">Todas las Entradas</h2>
+<section class="sec" id="entradas" aria-labelledby="s-ent"><h2 id="s-ent">Todas las entradas</h2>
 <p class="lead">Cada entrada recoge las expresiones clave de una clase de estudio.</p>
 <div class="cards">
 %s</div></section>
-<section class="sec" id="guias" aria-labelledby="s-gui"><h2 id="s-gui">Guías de Estudio</h2>
+<section class="sec" id="guias" aria-labelledby="s-gui"><h2 id="s-gui">Guías de estudio</h2>
 <p class="lead">Cada guía semanal incluye: %s.</p>
 <div class="cards">
 %s</div></section>
-<section class="sec" id="ruta" aria-labelledby="s-rut"><h2 id="s-rut">Mi Ruta</h2>
+<section class="sec" id="ruta" aria-labelledby="s-rut"><h2 id="s-rut">Mi ruta</h2>
 <p class="lead">%s · %s.</p>
 <div class="later goals">%s</div>
 <ol class="road">
