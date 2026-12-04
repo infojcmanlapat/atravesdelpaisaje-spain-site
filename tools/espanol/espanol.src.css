@@ -187,11 +187,11 @@ a.c:hover{background:rgba(255,255,255,.1)}
   .intro{position:absolute;left:156u;top:513u;width:575u;margin:0;font:400 19u/23.5u var(--serif);color:#2a2018}
   .cardwrap{display:contents}
   .card{position:static;border:0;padding:0;margin:0;background:none;clip-path:none;filter:none}
-  .card-exp .exp-list{position:absolute;left:188u;top:655.2u;display:grid;grid-template-columns:20u minmax(170u,max-content) max-content;column-gap:14u;grid-auto-rows:23.55u;align-items:center}
+  .card-exp .exp-list{position:absolute;left:188u;top:655.2u;display:grid;grid-template-columns:20u minmax(170u,max-content) max-content;column-gap:14u;grid-auto-rows:minmax(23.55u,auto);align-items:start}
   .exp-list li{display:contents}
-  .exp-list svg{grid-row:auto;width:20u;height:20u;margin:0;color:var(--check)}
+  .exp-list svg{grid-row:auto;width:20u;height:20u;margin:1.8u 0 0;color:var(--check)}
   .exp-list b{display:block;font:800 18.2u/23u var(--nun);color:#24100c;white-space:nowrap}
-  .exp-list span{display:block;font:500 17u/23u var(--nun);color:#33241b;white-space:nowrap}
+  .exp-list span{display:block;max-width:272u;font:500 17u/23.55u var(--nun);color:#33241b;white-space:normal}
   .note-text{position:absolute;left:182u;top:861u;width:470u;margin:0;padding:0;font:500 28.5u/34u var(--hand);color:#2b2118;transform:rotate(-1.2deg);transform-origin:0 0}
   .polaroid{position:absolute;left:700u;top:698u;width:240u;height:268u;margin:0;transform-origin:0 0;transform:matrix(1,.126,-.2052,1,0,0);z-index:3}
   .pol{width:240u;height:268u;padding:10u 14u 30u 9u;box-shadow:0 3u 9u rgba(40,20,8,.32)}

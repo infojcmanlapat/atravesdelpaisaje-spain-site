@@ -16,7 +16,7 @@ OUT = os.environ.get('ESPANOL_OUT') or os.path.join(ROOT, 'espanol')
 
 MONTHS = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre']
 MABBR = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic']
-MAX_EXPR, MAX_INTRO, MAX_NOTE, MAX_GLOSS, MAX_TERM = 5, 190, 120, 32, 22
+MAX_EXPR, MAX_INTRO, MAX_NOTE, MAX_GLOSS, MAX_TERM = 5, 190, 120, 64, 22
 warnings = []
 
 def load(name):

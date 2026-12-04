@@ -187,11 +187,11 @@ a.c:hover{background:rgba(255,255,255,.1)}
   .intro{position:absolute;left:9.75rem;top:32.0625rem;width:35.9375rem;margin:0;font:400 1.1875rem/1.4688rem var(--serif);color:#2a2018}
   .cardwrap{display:contents}
   .card{position:static;border:0;padding:0;margin:0;background:none;clip-path:none;filter:none}
-  .card-exp .exp-list{position:absolute;left:11.75rem;top:40.95rem;display:grid;grid-template-columns:1.25rem minmax(10.625rem,max-content) max-content;column-gap:0.875rem;grid-auto-rows:1.4719rem;align-items:center}
+  .card-exp .exp-list{position:absolute;left:11.75rem;top:40.95rem;display:grid;grid-template-columns:1.25rem minmax(10.625rem,max-content) max-content;column-gap:0.875rem;grid-auto-rows:minmax(1.4719rem,auto);align-items:start}
   .exp-list li{display:contents}
-  .exp-list svg{grid-row:auto;width:1.25rem;height:1.25rem;margin:0;color:var(--check)}
+  .exp-list svg{grid-row:auto;width:1.25rem;height:1.25rem;margin:0.1125rem 0 0;color:var(--check)}
   .exp-list b{display:block;font:800 1.1375rem/1.4375rem var(--nun);color:#24100c;white-space:nowrap}
-  .exp-list span{display:block;font:500 1.0625rem/1.4375rem var(--nun);color:#33241b;white-space:nowrap}
+  .exp-list span{display:block;max-width:17rem;font:500 1.0625rem/1.4719rem var(--nun);color:#33241b;white-space:normal}
   .note-text{position:absolute;left:11.375rem;top:53.8125rem;width:29.375rem;margin:0;padding:0;font:500 1.7812rem/2.125rem var(--hand);color:#2b2118;transform:rotate(-1.2deg);transform-origin:0 0}
   .polaroid{position:absolute;left:43.75rem;top:43.625rem;width:15rem;height:16.75rem;margin:0;transform-origin:0 0;transform:matrix(1,.126,-.2052,1,0,0);z-index:3}
   .pol{width:15rem;height:16.75rem;padding:0.625rem 0.875rem 1.875rem 0.5625rem;box-shadow:0 0.1875rem 0.5625rem rgba(40,20,8,.32)}
