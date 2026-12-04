@@ -1,0 +1,56 @@
+{
+  "sections": [
+    "Resumen",
+    "Plan de 7 días",
+    "Contenido de estudio",
+    "Ejemplos",
+    "Ejercicios",
+    "Palabras del Día recientes"
+  ],
+  "guides": [
+    {
+      "id": "semana-04",
+      "order": 1,
+      "title": "Semana 04 — Mi presentación completa (conectores, opiniones y gustos)",
+      "short": "Semana 04 · Presentación",
+      "period": "23–29 nov 2026",
+      "unit": "Unidad 1",
+      "description": "Conectores, opiniones y gustos para unir todo en una presentación de tres minutos.",
+      "link": "#",
+      "status": "soon"
+    },
+    {
+      "id": "semana-03",
+      "order": 2,
+      "title": "Semana 03 — Describir personas y lugares (ser, estar y hay)",
+      "short": "Semana 03 · Ser, estar y hay",
+      "period": "16–22 nov 2026",
+      "unit": "Unidad 1",
+      "description": "Describir personas y lugares eligiendo bien entre ser, estar y hay.",
+      "link": "#",
+      "status": "soon"
+    },
+    {
+      "id": "semana-02",
+      "order": 3,
+      "title": "Semana 02 — Mi semana (reflexivos, irregulares y frecuencia)",
+      "short": "Semana 02 · Mi semana",
+      "period": "9–15 nov 2026",
+      "unit": "Unidad 1",
+      "description": "Verbos reflexivos, irregulares y expresiones de frecuencia para contar cómo es tu semana.",
+      "link": "#",
+      "status": "soon"
+    },
+    {
+      "id": "semana-01",
+      "order": 4,
+      "title": "Semana 01 — Hablar de mí y de mi rutina",
+      "short": "Semana 01 · Hablar de mí",
+      "period": "3–8 nov 2026",
+      "unit": "Unidad 1",
+      "description": "El presente, ser y estar y los verbos como gustar para hablar de ti y de tu rutina.",
+      "link": "#",
+      "status": "soon"
+    }
+  ]
+}

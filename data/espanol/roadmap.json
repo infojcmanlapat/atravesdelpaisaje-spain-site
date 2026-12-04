@@ -1,0 +1,94 @@
+{
+  "phase": "Fase 1 · una unidad por mes · meta: B2 sólido en 2027",
+  "daily": "45 minutos al día",
+  "goals": [
+    "DELE B2 · 22 may 2027",
+    "CCSE",
+    "C2 como meta final"
+  ],
+  "later": [
+    {
+      "phase": "Fase 2",
+      "year": "2028",
+      "goal": "Nivel C1"
+    },
+    {
+      "phase": "Fase 3",
+      "year": "2029",
+      "goal": "CCSE y camino al C2"
+    },
+    {
+      "phase": "Fase 4",
+      "year": "2029–2030",
+      "goal": "DELE C2"
+    }
+  ],
+  "units": [
+    {
+      "n": 1,
+      "title": "Hablar de mí y de mi rutina",
+      "when": "Nov 2026",
+      "state": "past"
+    },
+    {
+      "n": 2,
+      "title": "Contar historias",
+      "when": "Dic 2026",
+      "state": "current"
+    },
+    {
+      "n": 3,
+      "title": "Planes y futuro",
+      "when": "Ene 2027",
+      "state": "next"
+    },
+    {
+      "n": 4,
+      "title": "Opinar y argumentar",
+      "when": "Feb 2027",
+      "state": "next"
+    },
+    {
+      "n": 5,
+      "title": "Describir y comparar",
+      "when": "Mar 2027",
+      "state": "next"
+    },
+    {
+      "n": 6,
+      "title": "Hipótesis y consejos",
+      "when": "Abr 2027",
+      "state": "next"
+    },
+    {
+      "n": 7,
+      "title": "Datos y encuestas",
+      "when": "May 2027",
+      "state": "next"
+    },
+    {
+      "n": 8,
+      "title": "Español formal",
+      "when": "Jun 2027",
+      "state": "next"
+    },
+    {
+      "n": 9,
+      "title": "Repaso B2 y examen",
+      "when": "Jul 2027",
+      "state": "next"
+    },
+    {
+      "n": 10,
+      "title": "Perífrasis verbales",
+      "when": "Ago 2027",
+      "state": "next"
+    },
+    {
+      "n": 11,
+      "title": "Español coloquial de España",
+      "when": "Sep 2027",
+      "state": "next"
+    }
+  ]
+}

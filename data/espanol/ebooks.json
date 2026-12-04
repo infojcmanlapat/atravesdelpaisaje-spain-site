@@ -1,0 +1,54 @@
+{
+  "ebooks": [
+    {
+      "id": "errores-tipicos",
+      "title": "Errores típicos al hablar español",
+      "kind": "free",
+      "description": "Hoja de consulta con los fallos más comunes, como la concordancia de «emocionado/a».",
+      "price": null,
+      "cover": null,
+      "link": "#",
+      "status": "soon"
+    },
+    {
+      "id": "pasados-en-una-pagina",
+      "title": "Los pasados en una página",
+      "kind": "free",
+      "description": "Indefinido, imperfecto y perfecto explicados en una sola página.",
+      "price": null,
+      "cover": null,
+      "link": "#",
+      "status": "soon"
+    },
+    {
+      "id": "cuaderno-contar-historias",
+      "title": "Cuaderno de ejercicios: contar historias",
+      "kind": "paid",
+      "description": "Las guías de estudio y las lecciones de la Unidad 2 reunidas en un cuaderno, con ejercicios y soluciones.",
+      "price": null,
+      "cover": null,
+      "link": "#",
+      "status": "soon"
+    },
+    {
+      "id": "palabra-del-dia-viajar",
+      "title": "Palabra del Día: vocabulario para viajar por España",
+      "kind": "paid",
+      "description": "Las Palabras del Día de Instagram con frases de ejemplo para viajar por España.",
+      "price": null,
+      "cover": null,
+      "link": "#",
+      "status": "soon"
+    },
+    {
+      "id": "mi-primer-ano",
+      "title": "Aprender español de adulto: mi primer año",
+      "kind": "paid",
+      "description": "Este diario de estudio en formato libro: el primer año aprendiendo español de España.",
+      "price": null,
+      "cover": null,
+      "link": "#",
+      "status": "soon"
+    }
+  ]
+}
